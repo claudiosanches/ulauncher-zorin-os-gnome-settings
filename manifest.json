@@ -1,0 +1,164 @@
+{
+  "manifest_version": "2",
+  "required_api_version": "2",
+  "name": "ZorinOS Gnome Settings",
+  "description": "Launch ZorinOS Gnome Settings panels directly",
+  "developer_name": "Claudio Sanches",
+  "icon": "icon.svg",
+  "preferences": [
+    {
+      "id": "applications",
+      "type": "keyword",
+      "name": "Applications Settings",
+      "default_value": "Applications Settings",
+      "description": "Manage installed applications and their permissions"
+    },
+    {
+      "id": "background",
+      "type": "keyword",
+      "name": "Background Settings",
+      "default_value": "Background Settings",
+      "description": "Change your background image to a wallpaper or photo"
+    },
+    {
+      "id": "bluetooth",
+      "type": "keyword",
+      "name": "Bluetooth Settings",
+      "default_value": "Bluetooth Settings",
+      "description": "Turn Bluetooth on and off and connect your devices"
+    },
+    {
+      "id": "color",
+      "type": "keyword",
+      "name": "Color Settings",
+      "default_value": "Color Settings",
+      "description": "Calibrate the color of your devices, such as displays, cameras or printers"
+    },
+    {
+      "id": "display",
+      "type": "keyword",
+      "name": "Display Settings",
+      "default_value": "Display Settings",
+      "description": "Choose how to use connected monitors and projectors"
+    },
+    {
+      "id": "keyboard",
+      "type": "keyword",
+      "name": "Keyboard Settings",
+      "default_value": "Keyboard Settings",
+      "description": "View and change keyboard shortcuts and set your typing preferences"
+    },
+    {
+      "id": "mouse",
+      "type": "keyword",
+      "name": "Mouse & Touchpad Settings",
+      "default_value": "Mouse & Touchpad Settings",
+      "description": "Change your mouse or touchpad sensitivity and select right or left-handed"
+    },
+    {
+      "id": "multitasking",
+      "type": "keyword",
+      "name": "Multitasking Settings",
+      "default_value": "Multitasking Settings",
+      "description": "Manage workspaces, hot corners, and window behavior"
+    },
+    {
+      "id": "network",
+      "type": "keyword",
+      "name": "Network Settings",
+      "default_value": "Network Settings",
+      "description": "Control how you connect to the Internet"
+    },
+    {
+      "id": "notifications",
+      "type": "keyword",
+      "name": "Notification Settings",
+      "default_value": "Notification Settings",
+      "description": "Control which notifications are displayed and what they show"
+    },
+    {
+      "id": "online-accounts",
+      "type": "keyword",
+      "name": "Online Accounts",
+      "default_value": "Online Accounts",
+      "description": "Connect to your online accounts and decide what to use them for"
+    },
+    {
+      "id": "power",
+      "type": "keyword",
+      "name": "Power & Battery Settings",
+      "default_value": "Power & Battery Settings",
+      "description": "View your battery status and change power saving settings"
+    },
+    {
+      "id": "printers",
+      "type": "keyword",
+      "name": "Printer Settings",
+      "default_value": "Printer Settings",
+      "description": "Add printers, view printer jobs and decide how you want to print"
+    },
+    {
+      "id": "privacy",
+      "type": "keyword",
+      "name": "Privacy & Security Settings",
+      "default_value": "Privacy & Security Settings",
+      "description": "Protect your personal information and control what others might see"
+    },
+    {
+      "id": "search",
+      "type": "keyword",
+      "name": "Search Settings",
+      "default_value": "Search Settings",
+      "description": "Control which applications show search results in the Activities Overview"
+    },
+    {
+      "id": "sharing",
+      "type": "keyword",
+      "name": "Sharing Settings",
+      "default_value": "Sharing Settings",
+      "description": "Control what you want to share with others"
+    },
+    {
+      "id": "sound",
+      "type": "keyword",
+      "name": "Sound Settings",
+      "default_value": "Sound Settings",
+      "description": "Change sound levels, inputs, outputs, and alert sounds"
+    },
+    {
+      "id": "system",
+      "type": "keyword",
+      "name": "System Settings",
+      "default_value": "System Settings",
+      "description": "View and manage core system information and behavior"
+    },
+    {
+      "id": "universal-access",
+      "type": "keyword",
+      "name": "Accessibility Settings",
+      "default_value": "Accessibility Settings",
+      "description": "Make it easier to see, hear, type, point and click"
+    },
+    {
+      "id": "wacom",
+      "type": "keyword",
+      "name": "Wacom Tablet Settings",
+      "default_value": "Wacom Tablet Settings",
+      "description": "Set button mappings and adjust stylus sensitivity for graphics tablets"
+    },
+    {
+      "id": "wifi",
+      "type": "keyword",
+      "name": "Wi-Fi Settings",
+      "default_value": "Wi-Fi Settings",
+      "description": "Control how you connect to Wi-Fi networks"
+    },
+    {
+      "id": "wwan",
+      "type": "keyword",
+      "name": "Mobile Network Settings",
+      "default_value": "Mobile Network Settings",
+      "description": "Configure mobile broadband and cellular network connections"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "manifest_version": "2",
   "required_api_version": "2",
-  "name": "ZorinOS Settings",
-  "description": "Launch ZorinOS Gnome Settings panels directly",
+  "name": "Zorin OS Settings",
+  "description": "Launch Zorin OS GNOME Settings panels directly",
   "developer_name": "Claudio Sanches",
-  "icon": "icon.svg",
+  "icon": "images/icon.svg",
   "preferences": [
     {
       "id": "applications",

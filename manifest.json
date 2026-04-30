@@ -1,7 +1,7 @@
 {
   "manifest_version": "2",
   "required_api_version": "2",
-  "name": "ZorinOS Gnome Settings",
+  "name": "ZorinOS Settings",
   "description": "Launch ZorinOS Gnome Settings panels directly",
   "developer_name": "Claudio Sanches",
   "icon": "icon.svg",
@@ -16,9 +16,9 @@
     {
       "id": "background",
       "type": "keyword",
-      "name": "Background Settings",
-      "default_value": "Background Settings",
-      "description": "Change your background image to a wallpaper or photo"
+      "name": "Appearance Settings",
+      "default_value": "Appearance Settings",
+      "description": "Change your background image and customize the look of your desktop"
     },
     {
       "id": "bluetooth",

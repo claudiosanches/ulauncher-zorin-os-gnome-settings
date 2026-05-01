@@ -16,7 +16,7 @@ This extension requires `gnome-control-center`, which is included with Zorin OS.
 
 1. Open Ulauncher Settings -> Extensions -> Add extension.
 2. Paste the following URL:
-   `https://github.com/claudiosanches/ulauncher-zorinos-gnome-settings`
+   `https://github.com/claudiosanches/ulauncher-zorin-os-gnome-settings`
 3. Click **Add**.
 
 ### Manual Installation (Developer Version)
@@ -28,7 +28,7 @@ This extension requires `gnome-control-center`, which is included with Zorin OS.
    ```
 3. Clone this repository into the extensions folder:
    ```bash
-   git clone https://github.com/claudiosanches/ulauncher-zorinos-gnome-settings ~/.local/share/ulauncher/extensions/com.github.claudiosanches.ulauncher-zorinos-gnome-settings
+   git clone https://github.com/claudiosanches/ulauncher-zorin-os-gnome-settings ~/.local/share/ulauncher/extensions/com.github.claudiosanches.ulauncher-zorin-os-gnome-settings
    ```
 4. Restart Ulauncher.
 

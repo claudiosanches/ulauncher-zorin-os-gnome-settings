@@ -2,7 +2,7 @@
 
 Simple [Ulauncher](https://ulauncher.io) extension for opening Zorin OS GNOME Settings panels directly from search.
 
-![screenshot](images/screenshot.gif)
+![screenshot](images/screenshot.png)
 
 ## Installation
 
